@@ -1,0 +1,25 @@
+# Swift Package Manager & build artifacts
+.build/
+.swiftpm/
+DerivedData/
+dist/
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+
+# Packaged macOS artifacts & backups
+*.app
+*.dmg
+*.dSYM
+*.macauthbackup
+
+# macOS metadata
+.DS_Store
+._*
+
+# Editors
+.vscode/
+.idea/
+*.swp
